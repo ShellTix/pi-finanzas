@@ -8,7 +8,7 @@ Aplicación web ligera para la gestión de economía doméstica y presupuestos c
 - `docs/`: Documentación técnica de diseño, prototipos de interfaz y diagramas de base de datos.
   - `F2_Diseno_Finanzas_Familiares.pdf`: Memoria completa de la Entrega 2 (Diseño).
 
-## 🛠️ Tecnologías previstas
+## Tecnologías previstas
 - **Frontend:** SPA (Single Page Application) responsive en HTML5, CSS3 y JavaScript.
 - **Backend:** API RESTful en Node.js / PHP con autenticación JWT y contraseñas cifradas con bcrypt.
 - **Base de datos:** MySQL 8.0 relacional.
